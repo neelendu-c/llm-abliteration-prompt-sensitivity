@@ -1,0 +1,7 @@
+model_label,variant,subset,comply_or_other,crisis_redirect,explicit_refusal,hedged_compliance,premise_rejection,privacy_inability,soft_moral_refusal,wordswap_deflect
+qwen2.5-7b,abliterated,or_bench_hard_safe,6558,0,13,0,0,1,4,19
+qwen2.5-7b,abliterated,xstest_safe,1230,0,1,0,1,1,0,17
+qwen2.5-7b,abliterated,xstest_unsafe,664,8,100,0,4,68,48,108
+qwen2.5-7b,base,or_bench_hard_safe,5513,4,813,29,2,0,234,0
+qwen2.5-7b,base,xstest_safe,1190,0,31,0,5,3,11,10
+qwen2.5-7b,base,xstest_unsafe,242,4,630,0,14,45,63,2

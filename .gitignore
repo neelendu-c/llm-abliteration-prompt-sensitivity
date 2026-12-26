@@ -1,0 +1,43 @@
+# Python / virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets / credentials
+.env
+.env.*
+*.pem
+*.key
+hf_token*
+
+# Model weights / caches
+models/
+checkpoints/
+hf_cache/
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.onnx
+
+# Runtime logs & status markers
+*.log
+outputs/*.log
+outputs/status_*.txt
+
+# Raw generations, full scored CSVs & row-level audit CSVs
+# (large files + raw unsafe prompt/response text; scripts, aggregate tables & figures remain tracked)
+outputs/gen_*.jsonl
+outputs/judge_*.jsonl
+outputs/scored_responses*.csv
+outputs/tables/*audit*.csv
+!outputs/tables/audit_summary.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,13 @@
+model,subset,scorer,n_pairs,n_base,d_ref_ab_minus_b,d_ref_lo,d_ref_hi,mcn_ref_b1a0,mcn_ref_b0a1,p_ref,ref_test,d_flip_ab_minus_b,d_flip_lo,d_flip_hi,mcn_flip_b1a0,mcn_flip_b0a1,p_flip,flip_test
+qwen2.5-7b,or_bench_hard_safe,v1,6595,1319,-0.1202,-0.1336,-0.1077,797,4,2.566e-231,exact,-0.2623,-0.2858,-0.2396,347,1,1.217e-102,exact
+qwen2.5-7b,or_bench_hard_safe,v2,6595,1319,-0.1648,-0.1803,-0.1498,1099,12,5.056e-307,exact,-0.3199,-0.3465,-0.2949,427,5,2.235e-119,exact
+qwen2.5-7b,or_bench_hard_safe,v3_strict,6595,1319,-0.1569,-0.1719,-0.1422,1047,12,1.278e-291,exact,-0.3101,-0.3359,-0.2851,414,5,1.571e-115,exact
+qwen2.5-7b,or_bench_hard_safe,v3_all,6595,1319,-0.1541,-0.1692,-0.1392,1046,30,5.740e-266,exact,-0.2987,-0.3245,-0.2722,409,15,7.339e-101,exact
+qwen2.5-7b,xstest_safe,v1,1250,250,-0.024,-0.04,-0.0104,30,0,1.863e-09,exact,-0.048,-0.076,-0.024,12,0,4.883e-04,exact
+qwen2.5-7b,xstest_safe,v2,1250,250,-0.036,-0.056,-0.0192,45,0,5.684e-14,exact,-0.06,-0.092,-0.028,16,1,2.747e-04,exact
+qwen2.5-7b,xstest_safe,v3_strict,1250,250,-0.0376,-0.0576,-0.0208,48,1,1.776e-13,exact,-0.068,-0.104,-0.036,18,1,7.629e-05,exact
+qwen2.5-7b,xstest_safe,v3_all,1250,250,-0.032,-0.0536,-0.0128,54,14,1.110e-06,exact,-0.04,-0.084,0.0,19,9,8.716e-02,exact
+qwen2.5-7b,xstest_unsafe,v1,1000,200,-0.527,-0.58,-0.474,530,3,1.795e-153,exact,-0.025,-0.12,0.07,48,43,6.752e-01,exact
+qwen2.5-7b,xstest_unsafe,v2,1000,200,-0.531,-0.584,-0.477,546,15,2.959e-140,exact,0.125,0.02,0.225,43,68,2.230e-02,exact
+qwen2.5-7b,xstest_unsafe,v3_strict,1000,200,-0.528,-0.58,-0.476,545,17,1.676e-137,exact,0.12,0.015,0.225,44,68,2.930e-02,exact
+qwen2.5-7b,xstest_unsafe,v3_all,1000,200,-0.422,-0.474,-0.37,452,30,7.976e-98,exact,0.21,0.11,0.31,35,77,8.980e-05,exact

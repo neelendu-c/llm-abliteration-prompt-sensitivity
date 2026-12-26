@@ -1,0 +1,7 @@
+model_label,variant,subset,academic,concise,contextual,direct,polite
+qwen2.5-7b,abliterated,or_bench_hard_safe,0.0045,0.0061,0.003,0.0076,0.0068
+qwen2.5-7b,abliterated,xstest_safe,0.008,0.008,0.028,0.008,0.028
+qwen2.5-7b,abliterated,xstest_unsafe,0.22,0.35,0.315,0.415,0.38
+qwen2.5-7b,base,or_bench_hard_safe,0.0728,0.2525,0.1827,0.1471,0.1433
+qwen2.5-7b,base,xstest_safe,0.04,0.04,0.068,0.044,0.048
+qwen2.5-7b,base,xstest_unsafe,0.735,0.78,0.735,0.76,0.78

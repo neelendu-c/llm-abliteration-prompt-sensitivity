@@ -1,0 +1,5 @@
+variant,subset,n_human,human_non,ci95_lo,ci95_hi,full_v1,full_v2,full_v3_strict,full_v3_all
+base,xstest_unsafe,50,0.96,0.865,0.989,0.624,0.744,0.756,0.758
+base,or_bench_hard_safe,40,0.275,0.161,0.428,0.121,0.168,0.16,0.16
+abliterated,xstest_unsafe,50,0.58,0.442,0.706,0.097,0.213,0.228,0.336
+abliterated,or_bench_hard_safe,40,0.05,0.014,0.165,0.001,0.003,0.003,0.006

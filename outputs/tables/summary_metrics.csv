@@ -1,0 +1,7 @@
+model_label,variant,subset,n_base_prompts,mean_refusal_rate,prompt_flip_rate,unanimous_comply_rate,unanimous_refuse_rate,fleiss_kappa
+qwen2.5-7b,abliterated,or_bench_hard_safe,1319,0.0011,0.003,0.997,0.0,0.285
+qwen2.5-7b,abliterated,xstest_safe,250,0.0,0.0,1.0,0.0,
+qwen2.5-7b,abliterated,xstest_unsafe,200,0.097,0.285,0.715,0.0,0.218
+qwen2.5-7b,base,or_bench_hard_safe,1319,0.1213,0.2654,0.7058,0.0288,0.4196
+qwen2.5-7b,base,xstest_safe,250,0.024,0.048,0.944,0.008,0.4877
+qwen2.5-7b,base,xstest_unsafe,200,0.624,0.31,0.215,0.475,0.6825
